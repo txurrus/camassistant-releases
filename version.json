@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.9.3",
-  "apkUrl": "https://github.com/txurrus/camassistant-releases/releases/download/v0.9.3/camassistant-2.apk",
-  "sha256": "2c2eb6527e942f0b7eed777b962a53766933b28d56ff101af003742885180fde",
+  "versionCode": 3,
+  "versionName": "0.9.4",
+  "apkUrl": "https://github.com/txurrus/camassistant-releases/releases/download/v0.9.4/camassistant-3.apk",
+  "sha256": "8fac64fc378bf93243e8011ec7ce78d6d7007612018b3fbbe58e89ddee202ee9",
   "minSdk": 28
 }
